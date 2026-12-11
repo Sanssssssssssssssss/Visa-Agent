@@ -13,6 +13,7 @@ Visa Agent 通过邮件收集申请信息与材料，再把 ZIP 发回客户。�
 | Run without model keys / 无密钥体验流程 | [CLI quickstart](../README.md#local-cli-demo) | [本机回放](../README.zh-CN.md#本机-cli-回放) |
 | Start a persistent email service / 常驻邮箱服务 | [Docker deployment](docker.md) | [Docker 部署](docker.zh-CN.md) |
 | Use Windows directly / Windows 本机运行 | [Native deployment](deployment.md) | [部署与启停](deployment.zh-CN.md) |
+| Restore a checkout / 从 GitHub 恢复 | [Restore Visa Agent](recovery.md#start-from-a-clean-checkout) | [恢复与重新部署](recovery.md#从-github-重新部署) |
 | Send emails and collect a ZIP / 发邮件走到交付 | [Three-route walkthrough](channels/email.md) | [三路线逐轮测试](channels/email.zh-CN.md) |
 
 The email walkthrough includes first messages, pre-filled worksheets, exact image/PDF filenames, expected states, reset commands and negative cases. New inboxes accept any customer address and subject by default. No project web page or customer registration is required.
